@@ -1,0 +1,6 @@
+{
+  "name": "Поток",
+  "description": "Личный кабинет с регистрацией, входом по email и паролю, профилем пользователя и заметками.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
