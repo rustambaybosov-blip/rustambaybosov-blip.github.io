@@ -4,8 +4,9 @@ import { AlertCircle, ArrowRight, Eye, EyeOff, Loader2 } from 'lucide-react';
 import { loginUser, registerUser } from '../lib/api';
 import { evaluatePasswordStrength, formatPhoneInput } from '../lib/format';
 import { ApiError, type AuthMode, type PublicUser } from '../types';
+import authArchImg from '../assets/images/auth_architecture_light_1796477488490.jpg';
 
-const AUTH_IMAGE_SRC = '/src/assets/images/auth_architecture_light_1796477488490.jpg';
+const AUTH_IMAGE_SRC = authArchImg;
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
 interface AuthScreenProps {

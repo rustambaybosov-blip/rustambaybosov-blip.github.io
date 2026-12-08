@@ -22,6 +22,7 @@ import {
   deleteNote,
   fetchMe,
   fetchNotes,
+  isStaticHosting,
   logoutUser,
   updateNote,
   updateProfile,
@@ -34,8 +35,9 @@ import {
   getInitials,
 } from '../lib/format';
 import { ApiError, type HomeSection, type NoteItem, type PublicUser } from '../types';
+import homeDeskImg from '../assets/images/home_minimal_desk_1796477488671.jpg';
 
-const BANNER_IMAGE_SRC = '/src/assets/images/home_minimal_desk_1796477488671.jpg';
+const BANNER_IMAGE_SRC = homeDeskImg;
 
 const SECTION_LABELS: Record<HomeSection, string> = {
   overview: 'Главная',
@@ -811,7 +813,9 @@ export function HomeWorkspace({
                     Личные заметки
                   </h1>
                   <p className="mt-1 text-sm text-slate-600">
-                    Видны только вам и сохраняются на сервере.
+                    {isStaticHosting()
+                      ? 'Видны только вам и сохраняются локально в этом браузере.'
+                      : 'Видны только вам и сохраняются на сервере.'}
                   </p>
                 </div>
 
